@@ -1,0 +1,21 @@
+* text=auto
+
+*.java text
+*.jsp text
+*.html text
+*.xml text
+*.css text
+*.js text
+*.sql text
+*.md text
+
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.svg binary
+*.ico binary
+*.eot binary
+*.ttf binary
+*.woff binary
+*.woff2 binary

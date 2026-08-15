@@ -1,0 +1,36 @@
+# NetBeans private settings
+nbproject/private/
+
+# Build output
+build/
+dist/
+out/
+target/
+bin/
+*.class
+*.war
+
+# Logs and temporary files
+logs/
+tmp/
+*.log
+
+# IDE and OS files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local environment
+*.env
+*.local
+web/WEB-INF/integrations.local.properties
+
+# Runtime uploads
+web/assets/app/img/avatars/
+web/assets/client/img/avatars/
+web/assets/client/img/banners/
+web/assets/client/img/reviews/
+web/assets/client/img/uploads/
